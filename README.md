@@ -5,6 +5,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/sdas-19/leetcode_soln/tree/master/0025-reverse-nodes-in-k-group) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/sdas-19/leetcode_soln/tree/master/0528-swapping-nodes-in-a-linked-list) |
@@ -21,4 +22,20 @@
 |  |
 | ------- |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sdas-19/leetcode_soln/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->

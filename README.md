@@ -38,4 +38,16 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sdas-19/leetcode_soln/tree/master/0023-merge-k-sorted-lists) |
+## Array
+|  |
+| ------- |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
+## Greedy
+|  |
+| ------- |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
+## Sorting
+|  |
+| ------- |
+| [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->

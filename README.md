@@ -21,6 +21,7 @@
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sdas-19/leetcode_soln/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Divide and Conquer
 |  |
@@ -50,4 +51,16 @@
 |  |
 | ------- |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
+## Math
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->

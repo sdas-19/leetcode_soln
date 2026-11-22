@@ -42,6 +42,7 @@
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 ## Greedy
 |  |
@@ -63,4 +64,8 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->

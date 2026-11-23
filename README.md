@@ -42,6 +42,7 @@
 ## Array
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+| [0090-subsets-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0090-subsets-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -70,4 +72,8 @@
 | ------- |
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->

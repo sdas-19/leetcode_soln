@@ -45,6 +45,7 @@
 | ------- |
 | [0090-subsets-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
 ## Greedy
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
 ## Backtracking
@@ -82,4 +84,12 @@
 |  |
 | ------- |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
+## Binary Search
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

@@ -54,6 +54,7 @@
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
+| [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
@@ -92,6 +93,7 @@
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
+| [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
@@ -100,6 +102,7 @@
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -145,4 +148,12 @@
 |  |
 | ------- |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->

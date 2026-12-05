@@ -29,6 +29,7 @@
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sdas-19/leetcode_soln/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -82,6 +83,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -139,4 +141,8 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
+## Stack
+|  |
+| ------- |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->

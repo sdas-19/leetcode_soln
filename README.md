@@ -57,6 +57,7 @@
 | [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -156,4 +158,20 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->

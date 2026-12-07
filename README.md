@@ -29,6 +29,7 @@
 | [0091-decode-ways](https://github.com/sdas-19/leetcode_soln/tree/master/0091-decode-ways) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sdas-19/leetcode_soln/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sdas-19/leetcode_soln/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
@@ -65,6 +66,7 @@
 ## Greedy
 |  |
 | ------- |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sdas-19/leetcode_soln/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -99,6 +101,7 @@
 | [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sdas-19/leetcode_soln/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/sdas-19/leetcode_soln/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4041-climbing-stairs-ii](https://github.com/sdas-19/leetcode_soln/tree/master/4041-climbing-stairs-ii) |
 ## Backtracking

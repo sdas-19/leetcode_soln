@@ -26,6 +26,7 @@
 | [0010-regular-expression-matching](https://github.com/sdas-19/leetcode_soln/tree/master/0010-regular-expression-matching) |
 | [0067-add-binary](https://github.com/sdas-19/leetcode_soln/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/sdas-19/leetcode_soln/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/sdas-19/leetcode_soln/tree/master/0091-decode-ways) |
 | [1250-longest-common-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/1250-longest-common-subsequence) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sdas-19/leetcode_soln/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -91,6 +92,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sdas-19/leetcode_soln/tree/master/0010-regular-expression-matching) |
 | [0072-edit-distance](https://github.com/sdas-19/leetcode_soln/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/sdas-19/leetcode_soln/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/sdas-19/leetcode_soln/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sdas-19/leetcode_soln/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |

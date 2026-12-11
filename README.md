@@ -58,6 +58,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/sdas-19/leetcode_soln/tree/master/0300-longest-increasing-subsequence) |
 | [0494-target-sum](https://github.com/sdas-19/leetcode_soln/tree/master/0494-target-sum) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sdas-19/leetcode_soln/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [1308-smallest-string-with-swaps](https://github.com/sdas-19/leetcode_soln/tree/master/1308-smallest-string-with-swaps) |
 | [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/sdas-19/leetcode_soln/tree/master/2706-minimum-score-by-changing-two-elements) |
@@ -154,6 +155,7 @@
 ## Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/sdas-19/leetcode_soln/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Knapsack Problem
 |  |
@@ -179,4 +181,8 @@
 |  |
 | ------- |
 | [2201-valid-arrangement-of-pairs](https://github.com/sdas-19/leetcode_soln/tree/master/2201-valid-arrangement-of-pairs) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/sdas-19/leetcode_soln/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
